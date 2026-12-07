@@ -36,13 +36,15 @@ Heavenly Crossplane claim testing and analysis tools.
 brew install XplorerHQ/dist/heavenly
 ```
 
-#### codify-rs
+<a id="codify-rs"></a>
+
+#### codify
 
 Multi-language L/N/C/P function metrics over tree-sitter, the Rust analysis CLI.
 
-```bash
-brew install XplorerHQ/dist/codify-rs
-```
+Install the Homebrew formula `xplorerhq/dist/codify`; the executable remains `codify-rs`.
+
+Legacy users must uninstall the old `codify-rs` formula before installing the distinct `codify` formula. There is no automatic migration.
 
 Or after tapping:
 
@@ -50,7 +52,6 @@ Or after tapping:
 brew install xplorer
 brew install xplorer-cache
 brew install heavenly
-brew install codify-rs
 ```
 
 ## Available Formulas
@@ -60,7 +61,7 @@ brew install codify-rs
 | `xplorer` | Crossplane resource explorer with claim-based discovery | 0.1.0 |
 | `xplorer-cache` | CLI for xplorer cache server | 0.1.0 |
 | `heavenly` | Heavenly Crossplane claim testing and analysis tools | 1.0.0 |
-| `codify-rs` | Multi-language L/N/C/P function metrics over tree-sitter | 0.1.0 |
+| `codify` | Multi-language L/N/C/P function metrics over tree-sitter | 0.2.0 |
 
 ## Usage
 
