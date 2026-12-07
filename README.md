@@ -42,9 +42,9 @@ brew install XplorerHQ/dist/heavenly
 
 Multi-language L/N/C/P function metrics over tree-sitter, the Rust analysis CLI.
 
-Install the Homebrew formula `xplorerhq/dist/codify`; the executable remains `codify-rs`.
-
-Legacy users must uninstall the old `codify-rs` formula before installing the distinct `codify` formula. There is no automatic migration.
+```bash
+brew install XplorerHQ/dist/codify
+```
 
 Or after tapping:
 
@@ -52,6 +52,7 @@ Or after tapping:
 brew install xplorer
 brew install xplorer-cache
 brew install heavenly
+brew install codify
 ```
 
 ## Available Formulas
