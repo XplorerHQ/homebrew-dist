@@ -4,23 +4,23 @@ class Codify < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.16.2/codify-rs-0.16.2-darwin-arm64.tar.gz"
-      sha256 "88c2b48a560d447480c64640a56e3c80b21a6bb65c7044244935ce403632960b"
+      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.17.0/codify-rs-0.17.0-darwin-arm64.tar.gz"
+      sha256 "5a64ee551aa0662bbe2f467cb6e9f95da0fab15f6370f3f71454e4f76ae27721"
     else
-      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.16.2/codify-rs-0.16.2-darwin-x64.tar.gz"
-      sha256 "380566898e20b19b7c434bdfba6527a74e84c04bc11f78a42fbd3b0ccb821bd7"
+      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.17.0/codify-rs-0.17.0-darwin-x64.tar.gz"
+      sha256 "32011e91287bf23dea1fad274238da6da3fc20df0e7d22ad840441ba215d0d7c"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.16.2/codify-rs-0.16.2-linux-arm64.tar.gz"
-      sha256 "520bf5856b835075a31bf306b527ffd07875779d887093407d0c215e830e0b43"
+      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.17.0/codify-rs-0.17.0-linux-arm64.tar.gz"
+      sha256 "680bfe66af34b7e15c93ccee0f5dfaba547ae92e63e9f17a372650497a4dfe43"
     else
-      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.16.2/codify-rs-0.16.2-linux-x64.tar.gz"
-      sha256 "f5895040a886f77617ad21372ebcf944ac5d00a8e6bd74d0ceda5deebfdf155a"
+      url "https://github.com/XplorerHQ/xplorer-community/releases/download/codify-rs-v0.17.0/codify-rs-0.17.0-linux-x64.tar.gz"
+      sha256 "e9c2dc6fcaecc872c66ac6b0a9a7a98524e05d7aca3e752b8728abc8ef72e2c3"
     end
   end
 
-  version "0.16.2"
+  version "0.17.0"
   license :cannot_represent
   conflicts_with "codify-rs", because: "both install the codify-rs executable"
 
